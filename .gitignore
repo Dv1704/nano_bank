@@ -1,0 +1,6 @@
+nanobank.db
+nanobank.db-journal
+nanobank.db-wal
+bin/
+*.exe
+/home/victor/projects/Nano-Bank/nanobank.db
